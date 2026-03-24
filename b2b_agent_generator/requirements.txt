@@ -1,0 +1,6 @@
+duckdb==1.1.2
+agno==1.0.1
+ddgs
+openai<2.0
+certifi
+python-dotenv

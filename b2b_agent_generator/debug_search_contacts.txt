@@ -1,0 +1,124 @@
+
+
+--- KEY PROFESSIONAL SIGNALS ---
+
+QUERY: site:linkedin.com/in/ "Georg Fischer" CEO OR Director
+
+<NO_RESULTS_FOUND />
+
+QUERY: site:linkedin.com/in/ "Georg Fischer" CTO OR CIO
+
+<NO_RESULTS_FOUND />
+
+QUERY: site:linkedin.com/in/ "Georg Fischer" PLM Teamcenter Windchill
+
+<NO_RESULTS_FOUND />
+
+QUERY: site:linkedin.com/in/ "Georg Fischer" MES "Opcenter" OR "SAP"
+
+<NO_RESULTS_FOUND />
+
+QUERY: site:linkedin.com/in/ "Georg Fischer" "Digital Transformation" Lead
+
+<NO_RESULTS_FOUND />
+
+QUERY: site:linkedin.com/in/ "Georg Fischer" "Business Application" Lead
+
+<NO_RESULTS_FOUND />
+
+QUERY: site:linkedin.com/in/ "Georg Fischer" Engineering "Data" Lead
+
+<NO_RESULTS_FOUND />
+
+QUERY: "Georg Fischer" PLM Switzerland
+<SOURCE ID="1">
+  <TITLE>georgesmusic.comhttps://www.georgesmusic.com › georges-music-jacksonville-beach-fl.htmlGeorge's Music: Jacksonville Beach, FL | Musical InstrumentsSee our large inventory of guitars, keyboards, drums,</TITLE>
+  <URL>https://www.georgesmusic.com/georges-music-jacksonville-beach-fl.html</URL>
+  <SNIPPET>See our large inventory of guitars, keyboards, drums, percussion, amps, ukuleles, live sound and recording equipment, band and orchestra, DJ, microphones and thousands of accessories to …</SNIPPET>
+</SOURCE>
+<SOURCE ID="2">
+  <TITLE>babynames.comhttps://babynames.com › name › georgGeorg: Name Meaning, Popularity and Info on BabyNames.com3 days ago&nbsp;&#0183;&#32;The name Georg is primarily a male name of Greek origin that means</TITLE>
+  <URL>https://babynames.com/name/georg</URL>
+  <SNIPPET>3 days ago&nbsp;&#0183;&#32;The name Georg is primarily a male name of Greek origin that means Farmer. The name George is a male given name of Greek origin, which means &quot;farmer&quot; or &quot;earthworker.&quot; It was …</SNIPPET>
+</SOURCE>
+<SOURCE ID="3">
+  <TITLE>saintgeorgejax.orghttps://www.saintgeorgejax.org › contact-usContact Us - saintgeorgejax2To send a quick message to Saint George Church, just type your name, email, subject &amp; message, then click s</TITLE>
+  <URL>https://www.saintgeorgejax.org/contact-us</URL>
+  <SNIPPET>To send a quick message to Saint George Church, just type your name, email, subject &amp; message, then click send! Your details were sent successfully! Keep right onto Fort George Rd where road splits; …</SNIPPET>
+</SOURCE>
+<SOURCE ID="4">
+  <TITLE>behindthename.comhttps://www.behindthename.com › name › georgMeaning, origin and history of the name GeorgApr 23, 2024&nbsp;&#0183;&#32;Form of George in several languages. This name was borne by the </TITLE>
+  <URL>https://www.behindthename.com/name/georg</URL>
+  <SNIPPET>Apr 23, 2024&nbsp;&#0183;&#32;Form of George in several languages. This name was borne by the German idealist philosopher Georg Wilhelm Friedrich Hegel (1770-1831).</SNIPPET>
+</SOURCE>
+<SOURCE ID="5">
+  <TITLE>namediscoveries.comhttps://namediscoveries.com › names › georgGeorg - Name Meaning and OriginThe name &quot;Georg&quot; is of Greek origin and is derived from the Greek name &quot;Georgios,&quot; mean</TITLE>
+  <URL>https://namediscoveries.com/names/georg</URL>
+  <SNIPPET>The name &quot;Georg&quot; is of Greek origin and is derived from the Greek name &quot;Georgios,&quot; meaning &quot;farmer&quot; or &quot;earthworker.&quot; It is a masculine name that has been widely used in various cultures and languages.</SNIPPET>
+</SOURCE>
+<SOURCE ID="6">
+  <TITLE>wiktionary.orghttps://en.wiktionary.org › wiki › GeorgGeorg - Wiktionary, the free dictionarySep 22, 2025&nbsp;&#0183;&#32;Proper noun Georg (plural Georgs) A male given name, a Scandinavian and conti</TITLE>
+  <URL>https://en.wiktionary.org/wiki/Georg</URL>
+  <SNIPPET>Sep 22, 2025&nbsp;&#0183;&#32;Proper noun Georg (plural Georgs) A male given name, a Scandinavian and continental Germanic variant of George.</SNIPPET>
+</SOURCE>
+<SOURCE ID="7">
+  <TITLE>nameberry.comhttps://nameberry.com › boy-baby-name-georgGeorg - Baby Name Meaning, Origin, and Popularity - NameberryMar 13, 2026&nbsp;&#0183;&#32;Georg is a masculine name representing the Germanic a</TITLE>
+  <URL>https://nameberry.com/b/boy-baby-name-georg</URL>
+  <SNIPPET>Mar 13, 2026&nbsp;&#0183;&#32;Georg is a masculine name representing the Germanic and Scandinavian form of George, ultimately derived from the Greek name Georgios (Γεώργιος), meaning &quot;farmer&quot; or &quot;earth …</SNIPPET>
+</SOURCE>
+<SOURCE ID="8">
+  <TITLE>parentingpatch.comhttps://parentingpatch.com › baby-names › GeorgGeorg - Baby Name, Origin, Meaning, And Popularity | Parenting PatchExplore the baby name Georg, including popularity over time, origin</TITLE>
+  <URL>https://parentingpatch.com/baby-names/Georg/</URL>
+  <SNIPPET>Explore the baby name Georg, including popularity over time, origin, meaning, pronunciation, potential sibling names, and more with our free Baby Names tool.</SNIPPET>
+</SOURCE>
+<SOURCE ID="9">
+  <TITLE>thinkbabynames.comhttps://www.thinkbabynames.com › meaning › GeorgGeorg - Name Meaning, What does Georg mean? - Think Baby NamesThinking of names? Complete 2021 information on the meaning of Georg, it</TITLE>
+  <URL>https://www.thinkbabynames.com/meaning/1/Georg</URL>
+  <SNIPPET>Thinking of names? Complete 2021 information on the meaning of Georg, its origin, history, pronunciation, popularity, variants and more as a baby boy name.</SNIPPET>
+</SOURCE>
+QUERY: "Georg Fischer" MES Switzerland
+<SOURCE ID="1">
+  <TITLE>georgesmusic.comhttps://www.georgesmusic.com › georges-music-jacksonville-beach-fl.htmlGeorge's Music: Jacksonville Beach, FL | Musical InstrumentsSee our large inventory of guitars, keyboards, drums,</TITLE>
+  <URL>https://www.georgesmusic.com/georges-music-jacksonville-beach-fl.html</URL>
+  <SNIPPET>See our large inventory of guitars, keyboards, drums, percussion, amps, ukuleles, live sound and recording equipment, band and orchestra, DJ, microphones and thousands of accessories to …</SNIPPET>
+</SOURCE>
+<SOURCE ID="2">
+  <TITLE>babynames.comhttps://babynames.com › name › georgGeorg: Name Meaning, Popularity and Info on BabyNames.com3 days ago&nbsp;&#0183;&#32;The name Georg is primarily a male name of Greek origin that means</TITLE>
+  <URL>https://babynames.com/name/georg</URL>
+  <SNIPPET>3 days ago&nbsp;&#0183;&#32;The name Georg is primarily a male name of Greek origin that means Farmer. The name George is a male given name of Greek origin, which means &quot;farmer&quot; or &quot;earthworker.&quot; It was …</SNIPPET>
+</SOURCE>
+<SOURCE ID="3">
+  <TITLE>saintgeorgejax.orghttps://www.saintgeorgejax.org › contact-usContact Us - saintgeorgejax2To send a quick message to Saint George Church, just type your name, email, subject &amp; message, then click s</TITLE>
+  <URL>https://www.saintgeorgejax.org/contact-us</URL>
+  <SNIPPET>To send a quick message to Saint George Church, just type your name, email, subject &amp; message, then click send! Your details were sent successfully! Keep right onto Fort George Rd where road splits; …</SNIPPET>
+</SOURCE>
+<SOURCE ID="4">
+  <TITLE>behindthename.comhttps://www.behindthename.com › name › georgMeaning, origin and history of the name GeorgApr 23, 2024&nbsp;&#0183;&#32;Form of George in several languages. This name was borne by the </TITLE>
+  <URL>https://www.behindthename.com/name/georg</URL>
+  <SNIPPET>Apr 23, 2024&nbsp;&#0183;&#32;Form of George in several languages. This name was borne by the German idealist philosopher Georg Wilhelm Friedrich Hegel (1770-1831).</SNIPPET>
+</SOURCE>
+<SOURCE ID="5">
+  <TITLE>namediscoveries.comhttps://namediscoveries.com › names › georgGeorg - Name Meaning and OriginThe name &quot;Georg&quot; is of Greek origin and is derived from the Greek name &quot;Georgios,&quot; mean</TITLE>
+  <URL>https://namediscoveries.com/names/georg</URL>
+  <SNIPPET>The name &quot;Georg&quot; is of Greek origin and is derived from the Greek name &quot;Georgios,&quot; meaning &quot;farmer&quot; or &quot;earthworker.&quot; It is a masculine name that has been widely used in various cultures and languages.</SNIPPET>
+</SOURCE>
+<SOURCE ID="6">
+  <TITLE>wiktionary.orghttps://en.wiktionary.org › wiki › GeorgGeorg - Wiktionary, the free dictionarySep 22, 2025&nbsp;&#0183;&#32;Proper noun Georg (plural Georgs) A male given name, a Scandinavian and conti</TITLE>
+  <URL>https://en.wiktionary.org/wiki/Georg</URL>
+  <SNIPPET>Sep 22, 2025&nbsp;&#0183;&#32;Proper noun Georg (plural Georgs) A male given name, a Scandinavian and continental Germanic variant of George.</SNIPPET>
+</SOURCE>
+<SOURCE ID="7">
+  <TITLE>nameberry.comhttps://nameberry.com › boy-baby-name-georgGeorg - Baby Name Meaning, Origin, and Popularity - NameberryMar 13, 2026&nbsp;&#0183;&#32;Georg is a masculine name representing the Germanic a</TITLE>
+  <URL>https://nameberry.com/b/boy-baby-name-georg</URL>
+  <SNIPPET>Mar 13, 2026&nbsp;&#0183;&#32;Georg is a masculine name representing the Germanic and Scandinavian form of George, ultimately derived from the Greek name Georgios (Γεώργιος), meaning &quot;farmer&quot; or &quot;earth …</SNIPPET>
+</SOURCE>
+<SOURCE ID="8">
+  <TITLE>parentingpatch.comhttps://parentingpatch.com › baby-names › GeorgGeorg - Baby Name, Origin, Meaning, And Popularity | Parenting PatchExplore the baby name Georg, including popularity over time, origin</TITLE>
+  <URL>https://parentingpatch.com/baby-names/Georg/</URL>
+  <SNIPPET>Explore the baby name Georg, including popularity over time, origin, meaning, pronunciation, potential sibling names, and more with our free Baby Names tool.</SNIPPET>
+</SOURCE>
+<SOURCE ID="9">
+  <TITLE>thinkbabynames.comhttps://www.thinkbabynames.com › meaning › GeorgGeorg - Name Meaning, What does Georg mean? - Think Baby NamesThinking of names? Complete 2021 information on the meaning of Georg, it</TITLE>
+  <URL>https://www.thinkbabynames.com/meaning/1/Georg</URL>
+  <SNIPPET>Thinking of names? Complete 2021 information on the meaning of Georg, its origin, history, pronunciation, popularity, variants and more as a baby boy name.</SNIPPET>
+</SOURCE>
